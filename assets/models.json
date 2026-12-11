@@ -19,12 +19,12 @@
     "fixed": false,
     "breakable": true,
     "name": "Mustangs Academic Fuel",
-    "size": 0.157,
+    "size": 0.175,
     "mass": 0.48,
     "material": "plastic",
     "color": "#b81725",
     "x": -2.55,
-    "y": 1.01,
+    "y": 1.03,
     "z": -2
   },
   {
@@ -33,12 +33,12 @@
     "fixed": false,
     "breakable": true,
     "name": "WinSlop Laptop V2",
-    "size": 0.3283,
+    "size": 0.38,
     "mass": 1.6,
     "material": "plastic",
     "color": "#555960",
     "x": 2.65,
-    "y": 1.12,
+    "y": 1.16,
     "z": -2
   },
   {
