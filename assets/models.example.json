@@ -1,0 +1,63 @@
+[
+  {
+    "name": "Ceramic mug placeholder",
+    "x": -3.4,
+    "y": 1.12,
+    "z": -2,
+    "size": 0.24,
+    "mass": 0.35,
+    "color": "#d78254",
+    "material": "ceramic"
+  },
+  {
+    "name": "Wooden box placeholder",
+    "x": -2.6,
+    "y": 1.22,
+    "z": -2,
+    "size": 0.48,
+    "mass": 2,
+    "color": "#946640",
+    "material": "wood"
+  },
+  {
+    "name": "Glass placeholder",
+    "x": 2.6,
+    "y": 1.12,
+    "z": -2,
+    "size": 0.28,
+    "mass": 0.3,
+    "color": "#77b6d4",
+    "material": "glass"
+  },
+  {
+    "name": "Plastic placeholder",
+    "x": 3.4,
+    "y": 1.18,
+    "z": -2,
+    "size": 0.36,
+    "mass": 0.2,
+    "color": "#e2c04f",
+    "material": "plastic"
+  },
+  {
+    "name": "Permanent cabinet placeholder",
+    "x": 0,
+    "y": 0.6,
+    "z": -4,
+    "size": 1.2,
+    "color": "#647680",
+    "fixed": true,
+    "breakable": false
+  },
+  {
+    "name": "Reusable test block",
+    "x": 0,
+    "y": 0.3,
+    "z": -1,
+    "size": 0.5,
+    "mass": 3,
+    "rotation": 35,
+    "color": "#9a76b8",
+    "breakable": false
+  }
+]
