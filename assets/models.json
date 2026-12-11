@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "url": "./assets/textbook.glb",
+    "rotation": 0,
+    "fixed": false,
+    "breakable": true,
+    "name": "Academic Suffering Textbook",
+    "size": 0.3,
+    "mass": 1.8,
+    "material": "wood",
+    "color": "#25345d",
+    "x": -3.45,
+    "y": 1.02,
+    "z": -2
+  },
+  {
+    "url": "./assets/academic_fuel.glb",
+    "rotation": 0,
+    "fixed": false,
+    "breakable": true,
+    "name": "Mustangs Academic Fuel",
+    "size": 0.157,
+    "mass": 0.48,
+    "material": "plastic",
+    "color": "#b81725",
+    "x": -2.55,
+    "y": 1.01,
+    "z": -2
+  },
+  {
+    "url": "./assets/winslop_laptop.glb",
+    "rotation": 0,
+    "fixed": false,
+    "breakable": true,
+    "name": "WinSlop Laptop V2",
+    "size": 0.3283,
+    "mass": 1.6,
+    "material": "plastic",
+    "color": "#555960",
+    "x": 2.65,
+    "y": 1.12,
+    "z": -2
+  },
+  {
+    "url": "./assets/chessboard.glb",
+    "rotation": 0,
+    "fixed": false,
+    "breakable": true,
+    "name": "Chessboard V5",
+    "size": 0.48,
+    "mass": 2.0,
+    "material": "wood",
+    "color": "#a38259",
+    "x": 3.35,
+    "y": 1.02,
+    "z": -2
+  }
+]
