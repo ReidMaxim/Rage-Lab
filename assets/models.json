@@ -1,6 +1,6 @@
 [
   {
-    "url": "./assets/textbook.glb",
+    "url": "./assets/Academic_Suffering_Textbook.glb",
     "rotation": 0,
     "fixed": false,
     "breakable": true,
@@ -14,7 +14,7 @@
     "z": -2
   },
   {
-    "url": "./assets/academic_fuel.glb",
+    "url": "./assets/Mustangs_Academic_Fuel.glb",
     "rotation": 0,
     "fixed": false,
     "breakable": true,
@@ -28,7 +28,7 @@
     "z": -2
   },
   {
-    "url": "./assets/winslop_laptop.glb",
+    "url": "./assets/WINSlop_Laptop_V2.glb",
     "rotation": 0,
     "fixed": false,
     "breakable": true,
@@ -42,13 +42,13 @@
     "z": -2
   },
   {
-    "url": "./assets/chessboard.glb",
+    "url": "./assets/Chessboard_V5.glb",
     "rotation": 0,
     "fixed": false,
     "breakable": true,
     "name": "Chessboard V5",
     "size": 0.48,
-    "mass": 2.0,
+    "mass": 2,
     "material": "wood",
     "color": "#a38259",
     "x": 3.35,
