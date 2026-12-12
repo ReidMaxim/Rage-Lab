@@ -1,0 +1,43 @@
+{
+  "width": 10,
+  "depth": 10,
+  "height": 3,
+  "colors": {
+    "floor": "#73777b",
+    "walls": "#adb5b7",
+    "sideWalls": "#8d999e",
+    "ceiling": "#777e83"
+  },
+  "spawn": [
+    0,
+    1.65,
+    3
+  ],
+  "lights": [
+    [
+      -2.6,
+      0
+    ],
+    [
+      2.6,
+      0
+    ]
+  ],
+  "tables": [
+    {
+      "x": -3,
+      "z": -2,
+      "width": 2,
+      "depth": 1.4,
+      "height": 0.925
+    },
+    {
+      "x": 3,
+      "z": -2,
+      "width": 2,
+      "depth": 1.4,
+      "height": 0.925
+    }
+  ],
+  "decor": []
+}
