@@ -1,58 +1,128 @@
 [
   {
-    "url": "./assets/Academic_Suffering_Textbook.glb",
-    "rotation": 0,
-    "fixed": false,
-    "breakable": true,
     "name": "Academic Suffering Textbook",
+    "url": "./assets/Academic_Suffering_Textbook.glb",
     "size": 0.3,
     "mass": 1.8,
     "material": "wood",
     "color": "#25345d",
     "x": -3.45,
     "y": 1.02,
-    "z": -2
-  },
-  {
-    "url": "./assets/Mustangs_Academic_Fuel.glb",
+    "z": -2,
     "rotation": 0,
     "fixed": false,
-    "breakable": true,
+    "breakable": true
+  },
+  {
     "name": "Mustangs Academic Fuel",
+    "url": "./assets/Mustangs_Academic_Fuel.glb",
     "size": 0.175,
     "mass": 0.48,
     "material": "plastic",
     "color": "#b81725",
     "x": -2.55,
     "y": 1.03,
-    "z": -2
-  },
-  {
-    "url": "./assets/WINSlop_Laptop_V2.glb",
+    "z": -2,
     "rotation": 0,
     "fixed": false,
-    "breakable": true,
+    "breakable": true
+  },
+  {
     "name": "WinSlop Laptop V2",
+    "url": "./assets/WINSlop_Laptop_V2.glb",
     "size": 0.38,
     "mass": 1.6,
     "material": "plastic",
     "color": "#555960",
     "x": 2.65,
     "y": 1.16,
-    "z": -2
-  },
-  {
-    "url": "./assets/Chessboard_V5.glb",
+    "z": -2,
     "rotation": 0,
     "fixed": false,
-    "breakable": true,
+    "breakable": true
+  },
+  {
     "name": "Chessboard V5",
+    "url": "./assets/Chessboard_V5.glb",
     "size": 0.48,
     "mass": 2,
     "material": "wood",
     "color": "#a38259",
     "x": 3.35,
     "y": 1.02,
-    "z": -2
+    "z": -2,
+    "rotation": 0,
+    "fixed": false,
+    "breakable": true
+  },
+  {
+    "name": "Wall Whiteboard",
+    "url": "./assets/Wall_Whiteboard_V2.glb",
+    "size": 2.1,
+    "mass": 8,
+    "material": "plastic",
+    "color": "#eeeeee",
+    "x": 0,
+    "y": 1.7,
+    "z": -4.82,
+    "rotation": 180,
+    "fixed": true,
+    "breakable": false,
+    "pitch": -90,
+    "colliders": [
+      {
+        "size": [
+          2.1,
+          0.0476,
+          1.33
+        ],
+        "offset": [
+          0,
+          -0.0315,
+          0.00756
+        ]
+      },
+      {
+        "size": [
+          1.638,
+          0.077,
+          0.0252
+        ],
+        "offset": [
+          0,
+          0.0168,
+          -0.66
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Dry Erase Eraser",
+    "url": "./assets/Dry_Erase_Eraser_V2.glb",
+    "size": 0.132,
+    "mass": 0.08,
+    "material": "plastic",
+    "color": "#333333",
+    "x": -0.42,
+    "y": 1.075,
+    "z": -4.803,
+    "rotation": 0,
+    "fixed": false,
+    "breakable": true,
+    "pitch": -90
+  },
+  {
+    "name": "Black Dry Erase Marker",
+    "url": "./assets/Black_Dry_Erase_Marker.glb",
+    "size": 0.149,
+    "mass": 0.05,
+    "material": "plastic",
+    "color": "#222222",
+    "x": 0.42,
+    "y": 1.066,
+    "z": -4.803,
+    "rotation": 0,
+    "fixed": false,
+    "breakable": true
   }
 ]
